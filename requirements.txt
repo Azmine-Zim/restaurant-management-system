@@ -1,0 +1,10 @@
+# This project uses only Python standard library
+# No external dependencies required
+
+# Python version requirement
+python>=3.7
+
+# Optional: For future enhancements
+# pytest>=7.0.0  # For unit testing
+# flask>=2.0.0   # For web interface
+# sqlalchemy>=1.4.0  # For database integration
